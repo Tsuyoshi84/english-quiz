@@ -46,7 +46,7 @@
 	},
 	"type": "module",
 	"dependencies": {
-		"@lucide/svelte": "^1.13.1",
+		"@lucide/svelte": "^1.96.0",
 		"motion": "^15.0.3"
 	},
 	"imports": {
